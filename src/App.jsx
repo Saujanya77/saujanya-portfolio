@@ -83,16 +83,16 @@ const PERSONAL_INFO = {
   college: "Netaji Subhash Engineering College",
   gpa: "8.5 / 10",
   graduation: "June 2026",
-
+  
   // Pre-configured email redirect links for 100% reliability across all devices & browsers
   emailSubject: "Opportunity / Inquiry for Saujanya Das",
   emailBody: "Hi Saujanya,\n\nI came across your portfolio and would like to connect regarding an opportunity/project.\n\nBest regards,",
-
+  
   // Direct Webmail Compose URLs
   gmailComposeLink: "https://mail.google.com/mail/?view=cm&fs=1&to=dassaujanya1911@gmail.com&su=Opportunity%20%2F%20Inquiry%20for%20Saujanya%20Das&body=Hi%20Saujanya%2C%0A%0AI%20came%20across%20your%20portfolio%20and%20would%20like%20to%20connect%20regarding%20an%20opportunity%2Fproject.%0A%0ABest%20regards%2C",
   outlookComposeLink: "https://outlook.live.com/mail/0/deeplink/compose?to=dassaujanya1911@gmail.com&subject=Opportunity%20%2F%20Inquiry%20for%20Saujanya%20Das&body=Hi%20Saujanya%2C%0A%0AI%20came%20across%20your%20portfolio%20and%20would%20like%20to%20connect%20regarding%20an%20opportunity%2Fproject.%0A%0ABest%20regards%2C",
   mailToLink: "mailto:dassaujanya1911@gmail.com?subject=Opportunity%20%2F%20Inquiry%20for%20Saujanya%20Das&body=Hi%20Saujanya%2C%0A%0AI%20came%20across%20your%20portfolio%20and%20would%20like%20to%20connect%20regarding%20an%20opportunity%2Fproject.%0A%0ABest%20regards%2C",
-
+  
   // Resume Direct Download Link
   resumeDirectDownload: "https://drive.google.com/uc?export=download&id=1rsWWmvUaC1DoEs86URooB9Hb2vnhCPf1",
   resumeViewLink: "https://drive.google.com/file/d/1rsWWmvUaC1DoEs86URooB9Hb2vnhCPf1/view?usp=sharing",
@@ -251,8 +251,8 @@ const PROJECTS_DATA = [
       "Secure authentication and real-time REST API integration"
     ],
     techStack: ["LLM APIs", "REST APIs", "Authentication", "Prompt Workflows", "Alerts"],
-    githubPlaceholder: "https://github.com/Saujanya77",
-    livePlaceholder: null
+    githubUrl: "https://github.com/Mayukh0108/ElderEase",
+    liveDemoUrl: "https://poetic-salmiakki-6e36ca.netlify.app/"
   },
   {
     id: "authentech",
@@ -270,8 +270,8 @@ const PROJECTS_DATA = [
       "Real-time fraud alerts and secure encrypted data handling"
     ],
     techStack: ["OCR", "LLM Pipelines", "Fraud Detection", "Document Validation", "Real-Time Alerts"],
-    githubPlaceholder: "https://github.com/Saujanya77",
-    livePlaceholder: null
+    githubUrl: "https://github.com/Mayukh0108/HackOdhisha-TeamFB",
+    liveDemoUrl: "https://hack-odhisha-team-fb.vercel.app/"
   },
   {
     id: "devsync",
@@ -289,8 +289,8 @@ const PROJECTS_DATA = [
       "Scalable backend architecture for persistent state"
     ],
     techStack: ["WebSockets", "Execution Engine", "REST APIs", "Backend Architecture", "Real-Time Sync"],
-    githubPlaceholder: "https://github.com/Saujanya77",
-    livePlaceholder: null
+    githubUrl: "https://github.com/Saujanya77/DevSync",
+    liveDemoUrl: "https://devsync-frontend-peh8.onrender.com/"
   }
 ];
 
@@ -432,8 +432,8 @@ export default function App() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16 sm:h-20">
             {/* Brand Logo */}
-            <a
-              href="#hero"
+            <a 
+              href="#hero" 
               className="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 rounded-lg p-1"
             >
               <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-blue-600 via-indigo-600 to-purple-600 p-[1px] shadow-lg shadow-indigo-500/20 group-hover:shadow-indigo-500/40 transition-shadow">
@@ -461,10 +461,11 @@ export default function App() {
                   <a
                     key={item.label}
                     href={item.href}
-                    className={`px-3.5 py-1.5 rounded-full text-xs font-medium transition-all duration-200 ${isActive
-                      ? "bg-gradient-to-r from-blue-600/90 to-indigo-600/90 text-white shadow-sm"
-                      : "text-slate-400 hover:text-slate-200 hover:bg-slate-800/50"
-                      }`}
+                    className={`px-3.5 py-1.5 rounded-full text-xs font-medium transition-all duration-200 ${
+                      isActive
+                        ? "bg-gradient-to-r from-blue-600/90 to-indigo-600/90 text-white shadow-sm"
+                        : "text-slate-400 hover:text-slate-200 hover:bg-slate-800/50"
+                    }`}
                   >
                     {item.label}
                   </a>
@@ -485,7 +486,7 @@ export default function App() {
                 <Download className="w-3.5 h-3.5 text-blue-400" />
                 <span>Download Resume</span>
               </a>
-
+              
               {/* Reliable Email Modal Trigger */}
               <button
                 type="button"
@@ -563,10 +564,10 @@ export default function App() {
         {/* ========================================== */}
         <section id="hero" className="pt-12 pb-20 sm:pt-20 sm:pb-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
-
+            
             {/* Left Hero Content */}
             <div className="lg:col-span-7 space-y-6">
-
+              
               {/* Status Pill */}
               <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-800/80 border border-slate-700/60 shadow-sm">
                 <span className="relative flex h-2 w-2">
@@ -806,7 +807,7 @@ export default function App() {
         {/* ========================================== */}
         <section id="about" className="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-
+            
             <div className="lg:col-span-5 space-y-4">
               <div className="inline-flex items-center gap-2 text-xs font-mono text-blue-400 uppercase tracking-widest bg-blue-500/10 px-3 py-1 rounded-full border border-blue-500/20">
                 <Code2 className="w-3.5 h-3.5" />
@@ -831,7 +832,7 @@ export default function App() {
               <h3 className="text-xl font-bold text-white flex items-center gap-2">
                 <span>About Saujanya Das</span>
               </h3>
-
+              
               <div className="space-y-4 text-slate-300 text-sm sm:text-base leading-relaxed">
                 <p>
                   I am a Computer Science graduate with hands-on experience in automation testing, backend development, APIs, and AI-powered applications.
@@ -1088,10 +1089,11 @@ export default function App() {
                 <button
                   key={cat}
                   onClick={() => setActiveFilter(cat)}
-                  className={`px-3.5 py-1.5 rounded-lg text-xs font-medium transition-all ${activeFilter === cat
-                    ? "bg-gradient-to-r from-blue-600 to-indigo-600 text-white shadow-sm"
-                    : "text-slate-400 hover:text-slate-200 hover:bg-slate-800/60"
-                    }`}
+                  className={`px-3.5 py-1.5 rounded-lg text-xs font-medium transition-all ${
+                    activeFilter === cat
+                      ? "bg-gradient-to-r from-blue-600 to-indigo-600 text-white shadow-sm"
+                      : "text-slate-400 hover:text-slate-200 hover:bg-slate-800/60"
+                  }`}
                 >
                   {cat}
                 </button>
@@ -1156,18 +1158,33 @@ export default function App() {
                     ))}
                   </div>
 
-                  <div className="pt-2 flex items-center gap-3">
-                    <a
-                      href={project.githubPlaceholder}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="flex-1 inline-flex items-center justify-center gap-2 px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white text-xs font-mono border border-slate-700 transition-colors"
-                      title="GitHub Repository"
-                    >
-                      <Github className="w-3.5 h-3.5" />
-                      <span>Code Repository</span>
-                      <ExternalLink className="w-3 h-3 text-slate-400" />
-                    </a>
+                  {/* Dual Action Buttons: Primary Live Demo + Code Repository */}
+                  <div className="pt-2 flex items-center gap-2.5">
+                    {project.liveDemoUrl && (
+                      <a
+                        href={project.liveDemoUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex-1 inline-flex items-center justify-center gap-2 px-3.5 py-2.5 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white text-xs font-semibold shadow-md shadow-indigo-600/20 transition-all group/btn"
+                        title={`Open live demo for ${project.title}`}
+                      >
+                        <Globe className="w-3.5 h-3.5 text-blue-200" />
+                        <span>Live Demo</span>
+                        <ArrowUpRight className="w-3.5 h-3.5 text-blue-200 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform" />
+                      </a>
+                    )}
+                    {project.githubUrl && (
+                      <a
+                        href={project.githubUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white text-xs font-mono border border-slate-700 transition-colors shrink-0"
+                        title={`View repository for ${project.title}`}
+                      >
+                        <Github className="w-3.5 h-3.5" />
+                        <span className="hidden sm:inline">Code</span>
+                      </a>
+                    )}
                   </div>
                 </div>
 
@@ -1259,7 +1276,7 @@ export default function App() {
 
           <div className="p-6 sm:p-8 rounded-2xl bg-slate-900/60 border border-slate-800 hover:border-slate-700 transition-all backdrop-blur-md">
             <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
-
+              
               <div className="md:col-span-8 space-y-2">
                 <div className="flex flex-wrap items-center gap-3">
                   <h3 className="text-xl sm:text-2xl font-bold text-white">
@@ -1269,11 +1286,11 @@ export default function App() {
                     Graduation: {PERSONAL_INFO.graduation}
                   </span>
                 </div>
-
+                
                 <div className="text-base text-indigo-300 font-medium">
                   {PERSONAL_INFO.degree}
                 </div>
-
+                
                 <p className="text-xs sm:text-sm text-slate-400 leading-relaxed pt-1">
                   Enrolled September 2022 &bull; Expected Completion June 2026. Comprehensive coursework in Data Structures, Algorithms, Operating Systems, Computer Networks, DBMS, Object-Oriented Software Engineering, and Web Systems.
                 </p>
@@ -1297,7 +1314,7 @@ export default function App() {
         <section id="contact" className="py-20 bg-gradient-to-b from-[#090D16] via-[#0b101c] to-[#070a12] border-t border-slate-800">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-
+              
               <div className="lg:col-span-6 space-y-4">
                 <div className="inline-flex items-center gap-2 text-xs font-mono text-emerald-400 uppercase tracking-widest bg-emerald-500/10 px-3 py-1 rounded-full border border-emerald-500/20">
                   <Mail className="w-3.5 h-3.5" />
@@ -1337,7 +1354,7 @@ export default function App() {
 
               {/* Direct Contact Cards */}
               <div className="lg:col-span-6 space-y-4">
-
+                
                 {/* Interactive Clickable Email Card that opens Email Modal */}
                 <div
                   onClick={handleOpenEmailAction}
@@ -1445,7 +1462,7 @@ export default function App() {
       {/* ========================================== */}
       <footer className="bg-[#05080e] border-t border-slate-800/80 py-12 text-slate-400 text-xs">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-
+          
           <div className="flex flex-col md:flex-row items-center justify-between gap-6">
             <div className="flex items-center gap-3">
               <div className="w-8 h-8 rounded-lg bg-gradient-to-tr from-blue-600 to-indigo-600 flex items-center justify-center font-mono font-bold text-white text-xs">
@@ -1514,11 +1531,11 @@ export default function App() {
       {/* 13. RELIABLE EMAIL LAUNCH MODAL             */}
       {/* ========================================== */}
       {emailModalOpen && (
-        <div
+        <div 
           className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-md animate-fadeIn"
           onClick={() => setEmailModalOpen(false)}
         >
-          <div
+          <div 
             className="bg-[#0f172a] border border-slate-700/80 rounded-2xl w-full max-w-md p-6 sm:p-7 shadow-2xl space-y-6 relative"
             onClick={(e) => e.stopPropagation()}
           >
