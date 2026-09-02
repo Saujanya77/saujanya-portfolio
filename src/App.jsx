@@ -192,7 +192,8 @@ const SKILL_CATEGORIES = [
       "RESTful API Design",
       "API Development",
       "HTML",
-      "CSS"
+      "CSS",
+      "TAILWIND CSS"
     ]
   },
   {
